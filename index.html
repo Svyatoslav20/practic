@@ -12,14 +12,17 @@
         <div class="settingsImg">
             <img src="img/SetLogo.svg" alt="Настройки" class="settingsBtn">
         </div>
-        <div class="settingsMenu">(не рабочее)
-            <p class="subinfo">Настроить задний фон:</p>
+        <div class="settingsMenu">
+            на данный момент ломает задний фон <br>(не использовать)!
+            <p class="subinfo">Настроить градиент<br>заднего фона:</p>
             <ul class="">
-                1<input type="color" value="#ffb67a" class="settings__color">
-                2<input type="color" value="#ffb24e" class="settings__color">
-                3<input type="color" value="#e76c64" class="settings__color">
-                4<input type="color" value="#ffb24e" class="settings__color">
-                5<input type="color" value="#ffb67a" class="settings__color">
+                1<input type="color" value="#ffb67a" class="settings__color" id="first">
+                2<input type="color" value="#ffb24e" class="settings__color" id="second">
+                3<input type="color" value="#e76c64" class="settings__color" id="third">
+                4<input type="color" value="#ffb24e" class="settings__color" id="fourth">
+                5<input type="color" value="#ffb67a" class="settings__color" id="fifth">
+                <input type="number" id="setInput" placeholder="Градусная мера" min="-360" max="360">
+                <div class="square"></div>*демонстрация фона
             </ul>
         </div>
     </div>
